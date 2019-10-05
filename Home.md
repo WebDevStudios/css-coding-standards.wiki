@@ -1,1 +1,1 @@
-Welcome to the css-coding-standards wiki!
+**`css-coding-standards`** is a package used to install WebDevStudio's CSS & SASS coding standards in your project. Unlike [WDS-Coding-Standards](https://github.com/WebDevStudios/WDS-Coding-Standards), it installs only CSS & SASS coding standards and is intended _not_ to be installed globally. 
