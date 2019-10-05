@@ -10,7 +10,7 @@ First, [remove WDS-Coding-Standards](https://github.com/WebDevStudios/php-coding
 
 _______
 
-Note you do not have to do the below steps removing global `sass-lint`, but it will ensure better compatibility with installations at the project level.
+Note you do not have to do the below steps removing global `sass-lint`, but it will ensure better compatibility with `css-coding-standards`.
 
 _____________
 
