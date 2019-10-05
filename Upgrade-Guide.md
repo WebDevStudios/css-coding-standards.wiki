@@ -8,6 +8,12 @@ ___________
 
 First, [remove WDS-Coding-Standards](https://github.com/WebDevStudios/php-coding-standards/wiki/Upgrade-Guide#remove-wds-coding-standards)
 
+_______
+
+Note you do not have to do the below steps removing global `sass-lint`, but it will ensure better compatibility with installations at the project level.
+
+_____________
+
 Use `npm -g list --depth=0` and see if the below packages are in the list. If it is, it is recommended you remove it from your global install using:
 
 _________
