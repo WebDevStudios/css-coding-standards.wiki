@@ -1,14 +1,10 @@
-_Draft/WIP_
-
-____________________
-
 If you are planning on using `css-coding-standards`, and have previously used [WDS-Coding-Standards](https://github.com/WebDevStudios/WDS-Coding-Standards), please follow this guide to upgrade your setup.
+
+**Note, installing css-coding-standards will not just magically work if you have `.editorconfig` files, `.sass-lint.*` files, or stylelint configurations in your project tree that point to other configurations.**
 
 ___________
 
 First, [remove WDS-Coding-Standards](https://github.com/WebDevStudios/php-coding-standards/wiki/Upgrade-Guide#remove-wds-coding-standards)
-
-_______
 
 Note you do not have to do the below steps removing global `sass-lint`, but it will ensure better compatibility with `css-coding-standards`.
 
@@ -44,4 +40,4 @@ If you were previously using WDS-Coding-Standards you may have your editor confi
       },
 ```
 
-You will need to disable any `--config` option pointing to globally installed sass configuration. You will also need to disable any `executable` paths pointing to any specific path.
+You will need to disable any `--config` option pointing to globally installed sass configurations. You will also need to disable any `executable` paths pointing to any specific path.
