@@ -1,1 +1,2 @@
-See [https://github.com/WebDevStudios/php-coding-standards/wiki/Progress-Log](https://github.com/WebDevStudios/php-coding-standards/wiki/Progress-Log)
+# Friday, 4/17/2020
+- Added this Wiki page for tracking progress
