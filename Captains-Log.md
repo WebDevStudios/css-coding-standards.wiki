@@ -2,6 +2,17 @@
 
 ---
 
+## 10.05.2020
+
+- Started porting more styles from sass-lint
+- This is going to take a while, so far 45 minutes/1 hour on `no-color-literals`
+- Started [PR](https://github.com/WebDevStudios/css-coding-standards/pull/9) so people can see work in progress
+- Got `no-color-literals` ported, with variable assignment support and rgb support (found [sh-waqar/stylelint-declaration-use-variable](https://github.com/sh-waqar/stylelint-declaration-use-variable) which helped me with this as it was not a built-in with style-lint)
+
+I am betting that a lot of these ports are going to require some plugins for help, and I am even anticipating having to write our own for some of these rules, which is going to bloat the overall effort a bit w/ time.
+
+...
+
 ## 09.30.2020
 
 - Chat with Greg and Corey and found we needed to port over all the rules from our [stylelint based config)(https://github.com/WebDevStudios/css-coding-standards/blob/master/.sass-lint.yml) to a new stylelint config that is less-than-complete [on wd_s)(https://github.com/WebDevStudios/wd_s/blob/master/.stylelintrc.js)
