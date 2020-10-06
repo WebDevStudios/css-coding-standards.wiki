@@ -11,7 +11,7 @@
 
 I am betting that a lot of these ports are going to require some plugins for help, and I am even anticipating having to write our own for some of these rules, which is going to bloat the overall effort a bit w/ time.
 
-...
+- Created a [todo](https://github.com/WebDevStudios/css-coding-standards/blob/feature/stylelint/sass-ports-todo.md) list to help me keep track of what is ported or not, will keep going on this...
 
 ## 09.30.2020
 
