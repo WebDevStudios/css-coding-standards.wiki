@@ -2,6 +2,15 @@
 
 ---
 
+## 10.07.2020
+
+- Created (based on a fork) [WebDevStudios/stylelint-no-debug](https://github.com/WebDevStudios/stylelint-no-debug) so we can have the no `@debug` rule
+- I think I may be slowly moving away from [WebDevStudios/coding-standards-dev](https://github.com/WebDevStudios/coding-standards-dev) as I have learned a bit more about module development and I may not need a centralized system anymore (so expect this to get deprecated soon)
+- Also moving away from using `npm version --no-git-tag` style and just letting `npm version MAJOR|MINOR|PATCH` do the work for me, so expect things to change there and documentation will need to be updated too!
+- Installed our new no `@debug` rule on `css-coding-standards`
+- Learning a TON about how to develop modules
+- Port of a few more rules
+
 ## 10.05.2020
 
 - Started porting more styles from sass-lint
